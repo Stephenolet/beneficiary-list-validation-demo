@@ -1,0 +1,21 @@
+{
+  "upload_type": "software",
+  "title": "Beneficiary List Validation, Synthetic Demo",
+  "creators": [
+    {
+      "name": "Olet, Stephen Charles",
+      "affiliation": "International Rescue Committee, Uganda",
+      "orcid": "0009-0003-1703-4522"
+    }
+  ],
+  "description": "Python workflow that checks a cash transfer payment list against registration and community-verified lists before payment. It normalises phone numbers and names, finds records missing from either list, phones shared by several households and mobile money numbers registered to another person, and gives each payment one action (hold, pay with documented exception, review or OK) with the reason. All lists are fictional.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "keywords": [
+    "cash transfers",
+    "data validation",
+    "record linkage",
+    "Python",
+    "synthetic data"
+  ]
+}
